@@ -1,38 +1,86 @@
-.App {
+/* ====== Color Variables ====== */
+:root {
+  /* Base Colors */
+  --color-bg: #faf9f6; /* Light Cream */
+  --color-bg-alt: #f3efe6; /* Slightly darker cream for alternating sections */
+
+  /* Accent Colors */
+  --color-accent: #eadbc8; /* Soft Beige / Sand */
+  --color-gold: #d4b483; /* Pale Gold elegance */
+
+  /* Text Colors */
+  --color-text: #333333; /* Charcoal Gray */
+  --color-text-secondary: #7b6f5b; /* Warm Taupe */
+
+  /* Highlight Color */
+  --color-highlight: #a3b18a; /* Muted Sage Green */
+
+  /* Typography */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* ====== Global Styles ====== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Section Styles ====== */
+section {
+  width: 100%; /* Full width background */
+  padding: 6rem 2rem;
+  box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+section .content {
+  max-width: 1000px; /* Centered content */
+  margin: 0 auto;
+}
+
+section:nth-child(even) {
+  background-color: var(--color-bg-alt);
+}
+
+section:nth-child(odd) {
+  background-color: var(--color-bg);
+}
+
+section + section {
+  border-top: 1px solid var(--color-accent);
+}
+
+/* Section Headings */
+section h2 {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px var(--color-text);
+  font-weight: bold;
   text-align: center;
+  margin-top: -4rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* ====== Buttons ====== */
+button {
+  background-color: var(--color-highlight);
   color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover {
+  background-color: var(--color-gold);
 }

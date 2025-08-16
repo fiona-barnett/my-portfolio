@@ -1,0 +1,43 @@
+.contact-grid {
+  display: grid;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(80px, auto));
+  justify-content: center; /* centers the grid items as a group */
+  gap: 50px; /* smaller gap */
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center horizontally */
+  justify-content: center; /* center vertically */
+  text-align: center;
+}
+
+.contact-card img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 8px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  filter: grayscale(100%);
+}
+
+.contact-card img:hover {
+  transform: scale(1.1);
+  filter: grayscale(0%);
+}
+
+.contact-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline; /* optional, if you still want it on hover */
+}
