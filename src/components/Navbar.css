@@ -39,3 +39,28 @@ html {
   scroll-padding-top: 50px; /* height of your navbar */
   scroll-behavior: smooth; /* optional, smooth scrolling */
 }
+
+/* ---------------- RESPONSIVE STYLES ---------------- */
+@media (max-width: 900px) {
+  .navbar {
+    gap: 1rem;
+  }
+
+  .navbar a {
+    font-size: 1rem;
+    margin: 0 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .navbar a {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+  }
+}
